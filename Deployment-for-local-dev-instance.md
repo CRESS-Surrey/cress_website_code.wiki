@@ -12,3 +12,8 @@ Get files from BitBucket
 Import dump into the DB
 
 Check permissions - https://www.drupal.org/node/244924 (Linux servers section)
+
+    [root@localhost]cd /path_to_drupal_installation
+    [root@localhost]chown -R drozas:www-data .
+    [root@localhost]find . -type d -exec chmod u=rwx,g=rx,o= '{}' \;
+    [root@localhost]find . -type f -exec chmod u=rw,g=r,o= '{}' \;
