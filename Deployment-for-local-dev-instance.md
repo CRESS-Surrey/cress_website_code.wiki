@@ -10,3 +10,7 @@ Get files from BitBucket
     mkdir default
     cd default
     git clone git@bitbucket.org:drozas/cress_website_files.git
+
+Import dump into the DB
+
+Check permissions - https://www.drupal.org/node/244924 (Linux servers section)
