@@ -13,7 +13,7 @@ Import dump into the DB
 
 Check permissions - https://www.drupal.org/node/244924 (Linux servers section)
 
-    [root@localhost]cd /path_to_drupal_installation
-    [root@localhost]chown -R drozas:www-data .
-    [root@localhost]find . -type d -exec chmod u=rwx,g=rx,o= '{}' \;
-    [root@localhost]find . -type f -exec chmod u=rw,g=r,o= '{}' \;
+    [root@localhost]cd /path_to_drupal_installation (cress_website_code)
+    [root@localhost]sudo chown -R drozas:www-data .
+    [root@localhost]sudo find . -type d -exec chmod u=rwx,g=rx,o= '{}' \;
+    [root@localhost]sudo find . -type f -exec chmod u=rw,g=r,o= '{}' \;
