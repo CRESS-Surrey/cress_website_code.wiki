@@ -6,7 +6,7 @@ Get code from GitHub
 
 Get files from BitBucket
 
-`cd cress_website_code/sites`
-`mkdir default`
-`cd default`
-`git clone git@bitbucket.org:drozas/cress_website_files.git`
+    cd cress_website_code/sites
+    mkdir default
+    cd default
+    git clone git@bitbucket.org:drozas/cress_website_files.git
