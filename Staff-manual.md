@@ -25,6 +25,9 @@ The new site allows you to create different types of contents. In the upper left
 
 For each of them, the general rule is that all those fields with a red asterisk are mandatory, and otherwise they are not. Specific instructions are given for some of the fields (e.g. maximum file size when you are uploading a PDF).
 
+![Example of the creation of a presentation](http://s10.postimg.org/bot7oqj9l/presentation_creation.png)
+
+
 You can create the following contents:
 
 - Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/publications/books Depending on the fields you decide to add, more or less information will be displayed in that page. E.g. if you add a link in the "Chapter Sample Link" field, this will generate a link in the "Download sample chapters" section automatically, including the authors.
