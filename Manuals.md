@@ -1,2 +1,2 @@
-- Staff manual
+- [Staff manual](https://github.com/CRESS-Surrey/cress_website_code/wiki/Staff-manual)
 - Admin manual
