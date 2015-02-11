@@ -23,7 +23,11 @@ The new site allows you to create different types of contents. In the upper left
 
 ![](http://s29.postimg.org/m9qkt7umf/add_contents.png)
 
-- Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/publications/books
+For each of them, the general rule is that all those fields with a red asterisk are mandatory, and otherwise they are not. Specific instructions are given for some of the fields (e.g. maximum file size when you are uploading a PDF).
+
+You can create the following contents:
+
+- Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/publications/books Depending on the fields you decide to add, more or less information will be displayed in that page. E.g. if you add a link in the "Chapter Sample Link" field, this will generate a link in the "Download sample chapters" section automatically, including the authors.
 - Events: These are the contents displayed in the mini calendar block, and at http://cress.soc.surrey.ac.uk/events (e.g. CRESS seminars).
-- Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/gallery-collection/galleries
-- 
+- Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/gallery-collection/galleries (e.g. pictures from a conference)
+- Links: These are the links to other groups and organisations linked at http://cress.soc.surrey.ac.uk/links/simulation-centres
