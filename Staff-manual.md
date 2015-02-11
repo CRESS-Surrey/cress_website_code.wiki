@@ -1,1 +1,10 @@
-S
+# Setting up your account the first time
+
+- Some of the accounts were migrated from the old Joomla site, and some of them were manually created. You should have received an e-mail with the full list of usernames/e-mails via the CRESS list. Please use any of those credentials to login into the site.
+- Click on Login->Reset Password or visit http://cress.soc.surrey.ac.uk/user/password
+
+![](http://postimg.org/image/njyd45779/)
+
+- You will receive an e-mail with the instructions to reset the password.
+
+# Login into the site and editing your profile
