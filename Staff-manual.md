@@ -15,4 +15,4 @@
 
 - By clicking on the "edit" tab, you can modify your profile at any point. This information is the one that will appear in several sections of the "People" section (e.g.: http://cress.soc.surrey.ac.uk/people , http://cress.soc.surrey.ac.uk/people/researchers , etc.). Those user profiles with "ongoing" status appear listed in both pages, while those with the status "Associated" are diplayed in the "Researchers involved in Associated CRESS projects" list at http://cress.soc.surrey.ac.uk/people/researchers 
 
-![](http://s12.postimg.org/9eig85izh/profile_example.png)
+![](http://s3.postimg.org/ycbjch4gz/profile2.png)
