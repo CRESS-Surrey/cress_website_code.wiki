@@ -37,4 +37,4 @@ You can create the following contents:
 
 Automatic revisions are created for each type of content, and they can be reverted to a previous state by an administrator at any point.
 
-If you have any questions, you can contact me at drozas@surrey.ac.uk
+If you have any questions/problems/suggestions, you can contact me at drozas@surrey.ac.uk
