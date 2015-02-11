@@ -17,9 +17,13 @@
 
 ![](http://s3.postimg.org/ycbjch4gz/profile2.png)
 
-# Login into the site and editing your profile
+# Creating conents
 
-The new site allows you to create different types of content, including: 
+The new site allows you to create different types of contents. In the upper left corner, you will find a link to the different contents you can create
+
+![](http://s29.postimg.org/m9qkt7umf/add_contents.png)
+
 - Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/publications/books
 - Events: These are the contents displayed in the mini calendar block, and at http://cress.soc.surrey.ac.uk/events (e.g. CRESS seminars).
 - Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/gallery-collection/galleries
+- 
