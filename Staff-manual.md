@@ -17,7 +17,7 @@
 
 ![](http://s3.postimg.org/ycbjch4gz/profile2.png)
 
-# Creating conents
+# Creating contents
 
 The new site allows you to create different types of contents. In the upper left corner, you will find a link to the different contents you can create
 
