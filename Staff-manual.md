@@ -5,7 +5,7 @@
 
 ![](http://s10.postimg.org/w27t8hdq1/reset_pass.png)
 
-- You will receive an e-mail with the instructions to reset the password.
+- You will receive an e-mail with the instructions to reset the password. This includes a temporal link, which will redirect you to your profile, in order to choose a new password.
 
 # Login into the site and editing your profile
 
