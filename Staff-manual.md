@@ -8,3 +8,7 @@
 - You will receive an e-mail with the instructions to reset the password.
 
 # Login into the site and editing your profile
+
+- Once you are logged into the site, you can edit your profile at any point by visiting http://cress.soc.surrey.ac.uk/user or clicking on the right upper corner: "Hello johndoe"
+
+![](http://s10.postimg.org/q006hzpa1/visit_profile.png)
