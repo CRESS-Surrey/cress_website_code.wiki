@@ -1,0 +1,323 @@
+====== Intro ======
+
+The following documents provides a set of guidelines for the creation of the CRESS theme
+
+====== General procedure ======
+
+@TO-DO: Discuss with Sam how he is planning to do the implementation in order to configure the back-end according to it. Split tasks.
+
+I.e.: 
+  * Planning to use ds? - http://drupal.org/project/ds
+  * Planning to use panels? - http://drupal.org/project/panels
+  * Planning to use node display settings? - i.e.: admin/structure/types/manage/project/display
+  * Image presets? - admin/config/media/image-styles
+  * View fields wrapping? - i.e.: admin/structure/views/view/links
+
+====== Description (by public web sections) ======
+
+@TO-DO: Discuss with Sam the format for the guidelines
+
+Template proposal:
+<code>
+  * URL: URL (or set of urls involved) +  (context related to that url/set)
+  * Blocks:
+    * Blocks involved in the context
+  * Comments:
+    * Set of comments groupped by block
+
+</code>
+
+**WIP**
+
+The list below desribes the components involved for each "public section" (in the sense of the sitemap)
+
+===== All urls and homepage=====
+
+
+  * URL: * (applies to the elements present for all the urls, context editable at admin/structure/context/list/all/edit)
+  * Blocks:
+    * calendar, highlights, upcoming events, masquerade, breadcrumb, projects highlighted
+  * Comments:
+    * Blocks are now configured using context: admin/structure/context (this applies to the whole site).
+    * Search block settings can be configured via custom_search: admin/config/search/custom_search
+    * Masquerade is only visible for admins, but it might be re-positioned
+    * Calendar and upcoming events are provided by a view: admin/structure/views/view/events_calendar/edit?destination=node/1. 
+      * Let me know if you need any changes on it (i.e.: wrap fields in classes).
+      * The tooltips are provided by a couple of modules that can be configured at:
+        * admin/config/user-interface/calendar_tooltips
+        * admin/config/user-interface/beautytips
+      * The announcements are generated through and specific content type.
+        * They are presented in an accordion block generated at admin/structure/views/view/announcements/edit?destination=node/1
+        * They are sorted using nodequeue: admin/structure/nodequeue/1/view/1
+      * The projects are generated through and specific content type.
+        * They are presented in an grid block admin/structure/views/view/projects/edit?destination=node/1
+        * They are sorted using nodequeue: admin/structure/nodequeue/2/view/2
+    * Sign option has been removed (as requested by Nigel).
+
+
+  * URL: home (context editable at admin/structure/context/list/home/edit)
+  * Blocks:
+    * search, Homepage Banner
+  * Comments:
+    * Search block settings can be configured via custom_search: admin/config/search/custom_search
+    * Homepage Banner is just a custom block with static html editable at admin/structure/block/manage/block/2/configure
+
+===== People =====
+
+
+  * URL: people (context editable at admin/structure/context/list/people/edit)
+  * Blocks:
+    * View: Staff: Staff Director, View: Staff: Staff Researchers, View: Staff: Staff Administrators
+  * Comments:
+    * In order to make the theming easier I finally decided to divide the table in 3 blocks. It was necessary to override some of the fields, please let me know if there is any rewritting of the output of the view you require from my side
+
+  * URL: people/director (context editable at admin/structure/context/list/people_director/edit)
+  * Blocks:
+    * N/A
+  * Comments:
+    * The data comes directly from the User Profile of Nigel. Some aliases have been established in order to keep the same structure
+    * In case the display of the user accounts is modified, this will update this page as well (we can of course override the tpl if a different format is required).
+
+  * URL: people/researchers (context editable at admin/structure/context/list/people_researchers/edit)
+  * Blocks:
+    * View: Staff: Staff Researchers All List
+  * Comments:
+    * This is a combination of a static page (in case some more information about the section needs to be added in the future) + an automatic block with the researchers groupped by a term.
+
+  * URL: people/administrators
+  * Blocks:
+    * N/A
+  * Comments:
+    * This is just a static page
+
+  * URL: people/[username]
+  * Blocks:
+    * N/A
+  * Comments:
+    * The data comes directly from the User Profile
+    * I used the default "thumbnail" image format for the pic, but we will probably need to create an specific one. Let me know if you want me to do it.
+
+
+===== Projects =====
+
+
+  * URL: projects (or projects/ongoing-research) (context editable at admin/structure/context/list/projects_ongoing/edit)
+  * Blocks:
+    * View: Projects: Projects Ongoing
+  * Comments:
+    * This is created using a static page (in case some extra contents want to be manually created) and a block generated by a view that returns a set of nodes of type Project, filtered by a Taxonomy Term.
+    * Nodes are presented in an accordion (as requested by Nigel). It might be necessary to perform some theming of it.
+
+  * URL: projects/completed-projects (context editable at admin/structure/context/list/projects_completed/edit)
+  * Blocks:
+    * View: Projects: Projects Completed
+  * Comments:
+    * This is created using a static page (in case some extra contents want to be manually created) and a block generated by a view that returns a set of nodes of type Project, filtered by a Taxonomy Term (same structure as previous case).
+    * Nodes are presented in an accordion (as requested by Nigel). It might be necessary to perform some theming of it.
+    * I used the default "thumbnail" image format, but we will probably need to create an specific one. Let me know if you want me to do it.
+
+
+===== Publications =====
+
+
+  * URL: publications (or publications/papers) (context editable at admin/structure/context/list/publications_papers/edit)
+  * Blocks:
+    * View: Publications: Publications Latest
+  * Comments:
+    * This is created using a static page (in case some extra contents want to be manually created) and a block generated by a view that returns a set of nodes of type Publication, groupped by a Taxonomy Term.
+    * Fields are overriden to link to the external address
+    * Nodes are presented in an accordion (as requested by Nigel). It might be necessary to perform some theming of it.
+
+  * URL: publications/books (context editable at /admin/structure/context/list/books/edit)
+  * Blocks:
+    * View: View: Books: Books All Download Chapters Links, View: Books: Books All Newest
+  * Comments:
+    * This is created using a static page (in case some extra contents want to be manually created) and a couple of blocks generated by a view.
+    * Nodes are presented in a list  and the output is rewritten to display or not the nodes according to if certain field is set. It might be necessary to perform some theming of it.
+    * I used the default "thumbnail" image format, but we will probably need to create an specific one. Let me know if you want me to do it.
+
+  * URL: publications/presentations (context editable at admin/structure/context/list/presentations/edit)
+  * Blocks:
+    * View: Presentations: Presentations All
+  * Comments:
+    * This is created using a static page (in case some extra contents want to be manually created) and a of block generated by a view presenting nodes of type Presentation.
+    * Nodes are presented in a grid using the default "thumbnail" image format, but we will probably need to create an specific one. Let me know if you want me to do it.
+
+
+===== Links =====
+
+
+  * URL: links (or links/simulation-centres) (context editable at admin/structure/context/list/links/edit)
+  * Blocks:
+    * View: Links: links_alphabetical
+  * Comments:
+    * This is created using a static page (in case some extra contents want to be manually created) and a block generated by a view that returns a set of nodes of type Link, groupped by a Taxonomy Term.
+    * Fields are overriden to use lightbox, so the nodes are loaded in a modal window (let me know if you need more information about this). They include a new image field, that is presented in a default image format. We will probably need to create an specific one. Let me know if you want me to do it.
+
+
+===== Events =====
+
+  * URL: events
+  * Blocks:
+    * N/A
+  * Comments:
+    * This is a page display generated by a view. It provides an exposed form to search by two fields and present the data in a table.
+    * Since the data migrated was coming from two different formats (with different fields), data was merged in order to estandarize the format. Fields that were pull into an unique field are overriden in the view automatically to be presented  with the same schema.
+
+
+  * URL: /events/calendar/month
+  * Blocks:
+    * N/A
+  * Comments:
+    * This is a view provided by the calendar module. The link is pointing to the current month view.
+    * It provides several displays (month, year, day), in case we want to hide some of them we can do it via backend configuring the view (let me know if you need it).
+
+
+
+  * URL: events/qualitycommons-workshop/
+  * Blocks:
+    * N/A
+  * Comments:
+    * This has been created migrating the old html of the previous static pages, therefore it has been kept as "Basic Pages".
+    * Several modules were employed to filter the html generated by Drupal and to provide features for internal links.
+    * We will probably need to adapt the appearance of these pages to follow the general style of the site (in this case it can be done via the editor).
+
+===== About Us =====
+
+  * URL: about-us (or about-us/contact-us)
+  * Blocks:
+    * N/A
+  * Comments:
+    * This has been created migrating the old html of the previous static pages, therefore it has been kept as “Basic Pages”.
+    * Several modules were employed to filter the html generated by Drupal and to provide features for internal links.
+    * The contact now is linked to a contact form (more details in the next section).
+    * It might be necessary to perform some changes (this can be done via WYSIWYG editor) to keep the coherence of the design.
+
+
+  * URL: contact
+  * Blocks:
+    * N/A
+  * Comments:
+    * This is now presented using a contact form. It migh be necessary to perform so theming changes in order to keep the system coherent with the rest of the design.
+
+
+
+  * URL: about-us/visiting-cress
+  * Blocks:
+    * N/A
+  * Comments:
+    * This has been created migrating the old html of the previous static pages, therefore it has been kept as “Basic Pages”.
+    * Several modules were employed to filter the html generated by Drupal and to provide features for internal links.
+    * It might be necessary to perform some changes (this can be done via WYSIWYG editor) to keep the coherence of the design.
+
+
+  * URL: about-us/visiting-cress/phd-opportunities
+  * Blocks:
+    * N/A
+  * Comments:
+    * This has been created migrating the old html of the previous static pages, therefore it has been kept as “Basic Pages”.
+    * Several modules were employed to filter the html generated by Drupal and to provide features for internal links.
+    * It might be necessary to perform some changes (this can be done via WYSIWYG editor) to keep the coherence of the design.
+
+
+===== Gallery =====
+
+  * URL: cress-gallery
+  * Blocks:
+    * N/A
+  * Comments:
+    * The gallery is generated by a combination of several modules, being the most important media_gallery.
+    * Each gallery is a node, and its settings can be changed directly on it (i.e.: /node/158/edit)
+    * It might be necessary to carry out some theming changes to keep the coherence of the design.
+
+====== Other sections ======
+
+  * URL: search (i.e.: search/node/qlectives)
+  * Blocks:
+    * N/A
+  * Comments:
+    * The format of the display of the nodes can be customized in the backend via Content Type configuration. Let me know if you want me to perform any changes.
+
+  * URL: 404
+  * Blocks:
+    * N/A
+  * Comments:
+    * We can create a basic page and change the config to point to it by default.
+
+  * URL: 403
+  * Blocks:
+    * N/A
+  * Comments:
+    * We can create a basic page and change the config to point to it by default.
+
+====== Logged users UI ======
+
+In order to simplify these tasks I have given permissions to logged in users to use admin_menu (ajax toolbar). In this way, we would not need to create any extra blocks (and perform more theming) to create a UI for logged in users. It can be tested by using masquerade to log in as admin and staff. Please let me know your thoughts on this
+
+
+
+===== Content Creation UI for Staff =====
+
+{{:ui_staff_contents.png?800x600|}}
+
+{{:ui_staff_profile.png?800x600|}}
+
+
+===== Content Creation UI for Admins =====
+
+{{:ui_admin.png?800x600|}}
+
+====== Entities displays ======
+
+Although some of the entities are presented in certain display, most of them are searchable and required theming in its "default node view" via its specific .tpl.
+The following section details if the node view will be presented (need theming) or not to the end user and provides an example of it.
+
+  * Announcement
+    * Node view is viewed by the end user: No
+    * Example: announcements/visiting-cress
+  * Article (kept for legacy purposes after the migration, all the nodes are unpublished)
+    * Node view is viewed by the end user: No
+    * Example: /node/67
+  * Basic Page
+    * Node view is viewed by the end user: No (depends on each page and it can be done via WYSIWYG editor)
+    * Example: people/researchers
+  * Announcement
+    * Node view is viewed by the end user: No
+    * Example: announcements/visiting-cress
+  * Book
+    * Node view is viewed by the end user: Yes
+    * Example: publications/books/researching-social-life
+  * Event
+    * Node view is viewed by the end user: Yes
+    * Example: events/lin-padgham-and-dhirendra-singh-improving-representation-cognitive-agents-agent-based
+  * Gallery
+    * Node view is viewed by the end user: Yes
+    * Example: cress-gallery/qualitycommons
+  * Link
+    * Node view is viewed by the end user: Yes
+    * Example: links/european-social-simulation-association
+  * Presentation
+    * Node view is viewed by the end user: No
+    * Example: presentations/emergence-and-social-dynamics
+  * Project
+    * Node view is viewed by the end user: Yes
+    * Example: projects/qlectives-quality-collectives
+  * Publication
+    * Node view is viewed by the end user: Yes
+    * Example: publications/papers/multilevel-and-agent-based-modelling-analysis-differential-school-effectiveness
+  * User Entity
+    * Node view is viewed by the end user: Yes
+    * Example: people/maria
+
+====== Other issues ======
+
+This section refers to some other general issues related to theming that could not be gather in the previous sections.
+
+  * Primary Links menu should be checked to include all the elements (Gallery item is out of the layer)
+  * Primary Links menu: the second level in the hierarchy is presented vertically, it should be presented horizontally (see Quality Workshops).
+  * Primary Links menu: the blocks are in an upper layer and the menu entries are overlapped (can be checked in any page but homepage)
+  * Easy breadcrumbs module is being employed and they are displayed in a block (see context admin/structure/context/list/all/edit). It will probably be necessary to perform some theming for it, let me know if you want to place it in some other region.
+  * Images paths of urls that are being hard-coded should be relative (some images disappear in the local installation although the images are downloaded locally). I.e.: University of Surrey logo.
+
+
+
