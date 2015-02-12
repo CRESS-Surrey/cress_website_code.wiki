@@ -319,5 +319,3 @@ This section refers to some other general issues related to theming that could n
   * Easy breadcrumbs module is being employed and they are displayed in a block (see context admin/structure/context/list/all/edit). It will probably be necessary to perform some theming for it, let me know if you want to place it in some other region.
   * Images paths of urls that are being hard-coded should be relative (some images disappear in the local installation although the images are downloaded locally). I.e.: University of Surrey logo.
 
-
-
