@@ -1,0 +1,132 @@
+====== Introduction ======
+
+During the next months two new instances based on QScience will be created: 
+  * CRESS (Centre for Research in Social Stimulation at University of Surrey): http://cress.soc.surrey.ac.uk
+  * QLectives Project site: http://www.qlectives.eu/ 
+It will be necessary to carry out a whole cycle of development (requirements gathering, analysis, design, implementation and testing) as well as performing  a migration of the data from the systems currently employed to run the websites. A set of patterns will be generated and shared in the public Patterns server to allow other potential external users to utilize and adapt them.
+The purpose of this page is to describe the proccess carried out to migrate CRESS site.
+
+
+===== Minutes from the Coding Meeting in Fribourg (17/01/2013) =====
+
+
+  * Current status:
+    * Designed already approved by Nigel.
+    * Theme development is WIP. Based on bartik. @sam
+
+  * @TO-DO:
+
+    * It will be necessary to set-up a development environment. @drozas
+      * Currently evaluating Pantheon:
+        * http://dev.cress.gotpantheon.com/
+        * https://dashboard.getpantheon.com
+      * It provides a whole dev/test/live set of enviroments, being very easy to move code/db/files from one instance to the other. We need to ensure the code/db/files can be easily exported for the future migration to the University server (Pantheon seems to offer the possibility directly, but we need to perform a real test).
+    * Talk to Nigel about the possibility of creating a set of wireframes to gather/extend requirements (it might be a good opportunity to extend the site if desired) @drozas
+      * Possible tool for wireframes (evaluate some more free ones): https://moqups.com
+    * Once we decide which development environment we will be working on (i.e.: Pantheon), it will be necessary to perform a migration of the current work already done (theming): @drozas, @sam
+    * The theme covers the agreed in the design. It might be necessary to extend for new entities once the whole functionality is developed: @drozas
+    * It will also be necessary to migrate the data from the current version of CRESS site (http://cress.soc.surrey.ac.uk). Investigate which CMS is behind (Joomla?) and get credentials to analyze the DB @drozas
+    * It will be necessary to present the CRESS site in March as part of the deliverable. The migration might become a task to achieve afterwards.
+
+
+====== Migration Plan ======
+
+The migration and development will be performed in several stages, the diagram below summarizes the most important interactions:
+
+{{:cress_migration.png?1500x1100|}}
+
+
+  * **Stage A**:
+    * A local copy of the current CRESS site based on Joomla 1.5 will be recreated with the provided DB dump and current version of the code.
+    * A local copy of the current version of the CRESS site developed in Drupal 7 (theme) in dev.cress.gotpantheon.com will also be retrieved locally.
+    * Making use of the module joomla (http://drupal.org/project/joomla) we will merge both versions, and push the merged DB into dev.cress.gotpantheon.com 
+  * **Stage B**:
+    * This refers to the main development phase, including:
+      * Convert the original data from stage in A to the new Drupal 7 architecture (i.e.: new content types, taxonomies, etc.), since the data provided as an output of Stage A is still designed according to the Joomla architecture. We will make use of modules such as: node_convert (http://drupal.org/project/node_convert), view_bulk_operations (http://drupal.org/project/views_bulk_operations) or migrate (http://drupal.org/project/migrate) to achieve this goal.
+      * Refine the theme according to the new architecture.
+      * Integrate the current platform with QScience, respecting also the Drupal 7 architecture previously described. This step could take its own iteration, so we can have a version with the new architecture deployed at Surrey's university servers.
+      * Develop any other extra necessary features.
+  * **Stage C**:
+    * Once all the development iterations are done, we will need to proceed to deploy the website to the servers of the University of Surrey. This stage will be performed in two stages:
+      * The DB/files/code from live.cress.getpantheon.com will be exported and adapted with the tools provided by the platform ( **IMPORTANT** : Test this stage properly, since it is quite critical) to a test server provided by CRESS.
+      * This version will be tested and after gather all the necessary feedback and perform all the required changes it will be deployed to the CRESS server, replacing the current version in Joomla.
+      * Before the deployment it will be necessary to configure the production server according to the Drupal requirements: http://drupal.org/requirements This task will also be tested in the CRESS test instance to avoid any possible problems during deployment.
+
+====== Stage A ======
+
+===== Original website =====
+
+  * Based on Joomla: version 1.5.15
+  * http://cress.soc.surrey.ac.uk/web/administrator
+  * Ask for credentials of:
+    * Joomla admin account
+    * Dump of current DB and copy of the code
+
+
+===== Testing Export dev.pantheon -> localhost =====
+
+This section describes the procedure carried out to set up a local instance of Pantheon locally that allow us to perform any kind of changes and tests without damaging any of the instances. The process is quite important since it is very similar to the one that will be carried out for the deployment during Stage C.
+
+
+  * Create new DB/user locally and import DB (taken directly from a Pantheon Backup https://dashboard.getpantheon.com/sites/502b8680-6c62-4cc8-ab1c-a94e54e566f6#dev/backups/backup-log)
+  * Checkout the code from the git repository (**IMPORTANT!**: if you do it directly from the Pantheon Backup you might end up having a 403 error)
+  * Create a multisite configuration for the local instance. As an example we will set localhost.cressp01
+  * Create a new settings.php file based on the default.settings.php and change settings to point this new DB
+<code>
+
+$databases = array (
+  'default' => 
+  array (
+    'default' => 
+    array (
+      'database' => 'cressp01',
+      'username' => 'cressp01',
+      'password' => 'cressp01',
+      'host' => 'localhost',
+      'port' => '',
+      'driver' => 'mysql',
+      'prefix' => '',
+    ),
+  ),
+);
+
+</code>
+
+  * Restore anonymous user account (necessary to run drush): http://drupal.org/node/1029506
+  * Import the DB downloaded from pantheon: i.e.: drozas@cress-laptop:~/workspace/cressp01/sites/localhost.cressp01$ zcat ../../../../cress_dev_2013-07-22T16-16-54_database.sql.gz | `drush sql-connect`
+  * Check the file settings are as expected at: admin/config/media/file-system , in our case:
+    * The files should point to the one in the multisite: sites/localhost.cressp01/files
+    * The files-private should point to the one in the multisite: sites/localhost.cressp01/files/private (if required)
+    * The tmp will point /tmp
+    * *These settings will vary for the University Server, and it will be necessary to check the permissions are properly configured*
+  * Extract the files provided by Pantheon and add them in the proper site instance (in this case sites/localhost.cressp01/files). Check permissions and flush caches.
+
+
+
+====== Resources ======
+  * Source files related to the migration: https://github.com/QScience/Cress
+  * Pantheon
+    * http://helpdesk.getpantheon.com/
+    * Import: http://helpdesk.getpantheon.com/customer/portal/articles/361245-choosing-your-start-state#importing-existing-sites
+    * Export: 
+      * http://helpdesk.getpantheon.com/customer/portal/articles/685368-restoring-an-environment-from-a-backup
+      * http://drupal.org/node/1692560
+      * https://getpantheon.atlassian.net/wiki/display/PANTHEON/Setting+Up+Local+Development
+    * Obsolete (but maybe useful for some commands):
+      * https://getpantheon.atlassian.net/wiki/display/PANTHEON/Manual+site+import
+      * https://getpantheon.atlassian.net/wiki/display/PANTHEON/Import+a+Site+Using+the+Pantheon+Migration+Module
+  * Drupal:
+    * http://drupal.org/project/joomla
+    * http://drupal.org/project/migrate
+    * http://drupal.org/project/migrate_extras
+    * http://drupal.org/project/feeds
+    * http://drupal.org/project/node_convert
+    * http://drupal.org/project/views_bulk_operations
+    * http://drupal.org/project/admin_views
+    * http://drupal.org/project/pathologic
+  * Joomla:
+    * Joomla localhost installation: http://docs.joomla.org/Use_Joomla!_on_your_own_computer
+    * Config file: http://www.ostraining.com/blog/how-tos/installation/how-to-move-your-joomla-15-site-to-a-new-server/
+    * In case we need to migrate to a higher version of Joomla:
+      * 1.5-> 2.5.1: http://extensions.joomla.org/extensions/migration-a-conversion/joomla-migration/11658
+      * 1.5-> 3.0.1: http://extensions.joomla.org/extensions/migration-a-conversion/joomla-migration/15609
