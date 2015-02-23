@@ -1,7 +1,7 @@
 # Setting up your account for the first time
 
 - Some of the accounts were migrated from the old Joomla site, and some of them were manually created. Depending on that, your username might have the format [FirstLetterFirstName][FirstName] or your previous one. You should have received an e-mail with the full list of usernames/e-mails via the CRESS list. Please use any of those credentials to login into the site. If you cannot find yours, ping me at drozas@surrey.ac.uk
-- Click on Login->Reset Password or visit http://cress.soc.surrey.ac.uk/user/password
+- Click on Login->Reset Password or visit http://cress.soc.surrey.ac.uk/web/user/password
 
 ![](http://s10.postimg.org/w27t8hdq1/reset_pass.png)
 
@@ -13,7 +13,7 @@
 
 
 
-- By clicking on the "edit" tab, you can modify your profile at any point. This information is the one that will appear in several sections of the "People" section (e.g.: http://cress.soc.surrey.ac.uk/people , http://cress.soc.surrey.ac.uk/people/researchers , etc.). Those user profiles with "ongoing" status appear listed in both pages, while those with the status "Associated" are diplayed in the "Researchers involved in Associated CRESS projects" list at http://cress.soc.surrey.ac.uk/people/researchers 
+- By clicking on the "edit" tab, you can modify your profile at any point. This information is the one that will appear in several sections of the "People" section (e.g.: http://cress.soc.surrey.ac.uk/web/people , http://cress.soc.surrey.ac.uk/web/people/researchers , etc.). Those user profiles with "ongoing" status appear listed in both pages, while those with the status "Associated" are displayed in the "Researchers involved in Associated CRESS projects" list at http://cress.soc.surrey.ac.uk/web/people/researchers 
 
 ![](http://s3.postimg.org/ycbjch4gz/profile2.png)
 
@@ -30,13 +30,13 @@ For each of them, the general rule is that all those fields with a red asterisk 
 
 You can create the following contents:
 
-- Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/publications/books Depending on the fields you decide to add, more or less information will be displayed in that page. E.g. if you add a link in the "Chapter Sample Link" field, this will generate a link in the "Download sample chapters" section automatically, including the authors.
-- Events: These are the contents displayed in the mini calendar block, and at http://cress.soc.surrey.ac.uk/events (e.g. CRESS seminars).
-- Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/gallery-collection/galleries (e.g. pictures from a conference)
-- Links: These are the links to other groups and organisations listed at http://cress.soc.surrey.ac.uk/links/simulation-centres
-- Presentations: These are the slides displayed at http://cress.soc.surrey.ac.uk/publications/presentations They are groupped by category (e.g. year, event, etc.). If you cannot find a suitable category, please contact an admin to create a taxonomy term for you.
-- Project: These are the projects listed at http://cress.soc.surrey.ac.uk/projects and http://cress.soc.surrey.ac.uk/completed-projects, depending on the field "status". They are listed in an accordion, in which the <!--break-> marker is used to mark the part which is displayed as a teaser.
-- Wiki page: These are simple pages, editable by all the members. This is the type used for instance for the list of publications (http://cress.soc.surrey.ac.uk/publications/papers).
+- Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/web/publications/books Depending on the fields you decide to add, more or less information will be displayed in that page. E.g. if you add a link in the "Chapter Sample Link" field, this will generate a link in the "Download sample chapters" section automatically, including the authors.
+- Events: These are the contents displayed in the mini calendar block, and at http://cress.soc.surrey.ac.uk/web/events (e.g. CRESS seminars).
+- Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/web/gallery-collection/galleries (e.g. pictures from a conference)
+- Links: These are the links to other groups and organisations listed at http://cress.soc.surrey.ac.uk/web/links/simulation-centres
+- Presentations: These are the slides displayed at http://cress.soc.surrey.ac.uk/web/publications/presentations They are grouped by category (e.g. year, event, etc.). If you cannot find a suitable category, please contact an admin to create a taxonomy term for you.
+- Project: These are the projects listed at http://cress.soc.surrey.ac.uk/web/projects and http://cress.soc.surrey.ac.uk/completed-projects, depending on the field "status". They are listed in an accordion, in which the <!--break-> marker is used to mark the part which is displayed as a teaser.
+- Wiki page: These are simple pages, editable by all the members. This is the type used for instance for the list of publications (http://cress.soc.surrey.ac.uk/web/publications/papers).
 
 Automatic revisions are created for each type of content, and they can be reverted to a previous state by an administrator at any point.
 
