@@ -35,7 +35,7 @@ You can create the following contents:
 - Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/web/gallery-collections/galleries (e.g. pictures from a conference)
 - Links: These are the links to other groups and organisations listed at http://cress.soc.surrey.ac.uk/web/links/simulation-centres
 - Presentations: These are the slides displayed at http://cress.soc.surrey.ac.uk/web/publications/presentations They are grouped by category (e.g. year, event, etc.). If you cannot find a suitable category, please contact an admin to create a taxonomy term for you.
-- Project: These are the projects listed at http://cress.soc.surrey.ac.uk/web/projects and http://cress.soc.surrey.ac.uk/completed-projects, depending on the field "status". They are listed in an accordion, in which the <!--break-> marker is used to mark the part which is displayed as a teaser.
+- Project: These are the projects listed at http://cress.soc.surrey.ac.uk/web/projects and http://cress.soc.surrey.ac.uk/web/completed-projects, depending on the field "status". They are listed in an accordion, in which the <!--break-> marker is used to mark the part which is displayed as a teaser.
 - Wiki page: These are simple pages, editable by all the members. This is the type used for instance for the list of publications (http://cress.soc.surrey.ac.uk/web/publications/papers).
 
 Automatic revisions are created for each type of content, and they can be reverted to a previous state by an administrator at any point.
