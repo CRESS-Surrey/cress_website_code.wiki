@@ -1,7 +1,10 @@
 # Setting up your account for the first time
 
 - Some of the accounts were migrated from the old Joomla site, and some of them were manually created. Depending on that, your username might have the format [FirstLetterFirstName][FullLastName] or your previous one. You should have received an e-mail with the full list of usernames/e-mails via the CRESS list. Please use any of those credentials to login into the site. If you cannot find yours, ping me at drozas@surrey.ac.uk
-- Click on "Click here to login as staff"  on the right bottom corner, and then on the "Request new password tab"; or visit http://cress.soc.surrey.ac.uk/web/user/password
+
+- Click on "Click here to login as staff" on the right bottom corner, and then on the "Request new password tab"; or visit http://cress.soc.surrey.ac.uk/web/user/password
+
+![Login](http://s30.postimg.org/xen4giykx/login.png)
 
 ![](http://s10.postimg.org/w27t8hdq1/reset_pass.png)
 
@@ -9,7 +12,9 @@
 
 # Logging into the site and editing your profile
 
-- Click on "Click here to login as staff"  on the right bottom corner or visit http://cress.soc.surrey.ac.uk/web/user/
+- Click on "Click here to login as staff" on the right bottom corner or visit http://cress.soc.surrey.ac.uk/web/user/
+
+![Login](http://s30.postimg.org/xen4giykx/login.png)
 
 - Once you are logged into the site, you can visit and edit your profile at any point by visiting http://cress.soc.surrey.ac.uk/web/user or clicking on the right upper corner: "Hello johndoe"
 
