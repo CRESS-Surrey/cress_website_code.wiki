@@ -31,7 +31,7 @@ For each of them, the general rule is that all those fields with a red asterisk 
 You can create the following contents:
 
 - Books: These are the contents displayed at http://cress.soc.surrey.ac.uk/web/publications/books Depending on the fields you decide to add, more or less information will be displayed in that page. E.g. if you add a link in the "Chapter Sample Link" field, this will generate a link in the "Download sample chapters" section automatically, including the authors.
-- Events: These are the contents displayed in the mini calendar block, and at http://cress.soc.surrey.ac.uk/web/events (e.g. CRESS seminars).
+- Events: These are the contents displayed in the mini calendar block in the homepage, and at http://cress.soc.surrey.ac.uk/web/events (e.g. CRESS seminars).
 - Gallery: These are collections of pictures, displayed at http://cress.soc.surrey.ac.uk/web/gallery-collections/galleries (e.g. pictures from a conference)
 - Links: These are the links to other groups and organisations listed at http://cress.soc.surrey.ac.uk/web/links/simulation-centres
 - Presentations: These are the slides displayed at http://cress.soc.surrey.ac.uk/web/publications/presentations They are grouped by category (e.g. year, event, etc.). If you cannot find a suitable category, please contact an admin to create a taxonomy term for you.
