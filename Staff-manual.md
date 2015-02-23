@@ -53,3 +53,5 @@ If you prefer to edit the HTML code directly, you will need to add the following
 `<!--break-->`
 
 ## How can I change between different text formats?
+
+![Selecting a text format](http://s30.postimg.org/cnqmhmfip/text_format.png)
