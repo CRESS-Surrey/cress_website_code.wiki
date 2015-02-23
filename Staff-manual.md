@@ -54,4 +54,6 @@ If you prefer to edit the HTML code directly, you will need to add the following
 
 ## How can I change between different text formats?
 
+The text fields of certain content types (e.g. the "body" field of an event http://cress.soc.surrey.ac.uk/web/node/add/event) support several text formats ("Filtered HTML", "WYSIWYG Filter", "Full HTML", etc.). You can change between all of them (e.g. to use the WYSIWYG editor) by clicking on the selector, as depicted in the figure below:
+
 ![Selecting a text format](http://s30.postimg.org/cnqmhmfip/text_format.png)
