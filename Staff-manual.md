@@ -9,7 +9,7 @@
 
 # Logging into the site and editing your profile
 
-- Once you are logged into the site, you can visit and edit your profile at any point by visiting http://cress.soc.surrey.ac.uk/user or clicking on the right upper corner: "Hello johndoe"
+- Once you are logged into the site, you can visit and edit your profile at any point by visiting http://cress.soc.surrey.ac.uk/web/user or clicking on the right upper corner: "Hello johndoe"
 
 
 
