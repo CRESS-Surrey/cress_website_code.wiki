@@ -1,4 +1,4 @@
-== Creating a staff account ==
+# Creating a staff account
 
 You will need to login as an administrator, and visit People -> Add user (or http://cress.soc.surrey.ac.uk/web/admin/people/create).
 
@@ -7,7 +7,7 @@ You will need to login as an administrator, and visit People -> Add user (or htt
 
 Remember to check the option "staff" in roles, in order to make this account appear in the people section (http://cress.soc.surrey.ac.uk/web/people)
 
-== Updating a staff account ==
+# Updating a staff account
 
 By default the staff account is as researcher and ongoing. To update the status, you will need to edit the account of that user, and change the status from "ongoing" to "associated" or "finished"
 
