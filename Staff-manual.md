@@ -64,3 +64,11 @@ If you prefer to edit the HTML code directly, you will need to add the following
 The text fields of certain content types (e.g. the "body" field of an event http://cress.soc.surrey.ac.uk/web/node/add/event) support several text formats ("Filtered HTML", "WYSIWYG Filter", "Full HTML", etc.). You can change between all of them (e.g. to use the WYSIWYG editor) by clicking on the selector, as depicted in the figure below:
 
 ![Selecting a text format](http://s30.postimg.org/cnqmhmfip/text_format.png)
+
+
+## How can I add a project to the homepage?
+
+You will need to mark this project as highlighted, which requires administration permissions. You can do it while viewing or editing the node:
+
+file:///home/drozas/Downloads/Screenshot%20from%202016-04-18%2014:43:26.png
+
