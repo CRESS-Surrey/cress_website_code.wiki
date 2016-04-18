@@ -66,8 +66,9 @@ The text fields of certain content types (e.g. the "body" field of an event http
 ![Selecting a text format](http://s30.postimg.org/cnqmhmfip/text_format.png)
 
 
-## How can I add a project to the homepage?
+## How can I add/remove a project to/from the homepage?
 
-You will need to mark this project as highlighted, which requires administration permissions. You can do it while viewing or editing the node:
+You will need to mark/unmark this project as highlighted, which requires administration permissions. You can do it while viewing or editing the node: 
+
 ![](https://cloud.githubusercontent.com/assets/1962473/14606204/098903a4-0574-11e6-8473-110d19c62433.png)
 
