@@ -68,7 +68,9 @@ The text fields of certain content types (e.g. the "body" field of an event http
 
 ## How can I add/remove a project to/from the homepage?
 
-You will need to mark/unmark this project as highlighted, which requires administration permissions. You can do it while viewing or editing the node: 
+You will need to mark/unmark this project as highlighted, which requires administration permissions. You can do it while viewing or editing the node. Select "Add/remove from highlight projects queue"
 
 ![](https://cloud.githubusercontent.com/assets/1962473/14606204/098903a4-0574-11e6-8473-110d19c62433.png)
+
+The project will be added in the top of the queue. As an administrator, you can sort out the queue in any order you wish at http://cress.soc.surrey.ac.uk/web/admin/structure/nodequeue/2/view/2
 
