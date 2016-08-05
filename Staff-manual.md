@@ -77,5 +77,7 @@ The project will be added in the top of the queue. As an administrator, you can 
 ## How can I create a page including files?
 
 You can create a wiki page. It includes a field to upload files (currently the following formats are allowed - txt, pdf, odp, nlogo, odt):
+![](https://cloud.githubusercontent.com/assets/1962473/17442448/19ddb354-5b36-11e6-98b6-3f6f2d90b3ad.png)
 
 You can use that link (right click on the file) to include it in a text or image in the WYSIWYG editor to link it: 
+![](https://cloud.githubusercontent.com/assets/1962473/17442450/1e4eb974-5b36-11e6-8f06-9bb98c279b02.png)
