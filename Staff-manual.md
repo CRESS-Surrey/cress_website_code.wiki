@@ -74,3 +74,8 @@ You will need to mark/unmark this project as highlighted, which requires adminis
 
 The project will be added in the top of the queue. As an administrator, you can sort out the queue in any order you wish at http://cress.soc.surrey.ac.uk/web/admin/structure/nodequeue/2/view/2
 
+## How can I create a page including files?
+
+You can create a wiki page. It includes a field to upload files (currently the following formats are allowed - txt, pdf, odp, nlogo, odt):
+
+You can use that link (right click on the file) to include it in a text or image in the WYSIWYG editor to link it: 
